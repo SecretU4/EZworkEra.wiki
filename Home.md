@@ -7,3 +7,4 @@ EZworkEra의 주 기능은 UpdateEra에 종속되어있기 때문에, UpdateEra�
 # 범례
 * [UpdateEra 소개](https://github.com/SecretU4/EZworkEra/wiki/_UpdateEra)
 * [유틸리티 사용 방법](https://github.com/SecretU4/EZworkEra/wiki/How-to-Use)
+* [프로그램 내 코드 관련 정보](https://github.com/SecretU4/EZworkEra/wiki/_About-Code)
