@@ -1,8 +1,15 @@
 # 개요
 개발하면서 특정 기능에 사용된 자료형, 클래스 역할 등을 기술합니다. 2019.11.13일 기준으로 작성되어있어 이후의 기능과 대응하지 않을 수 있습니다.
-# 사용된 모듈 설명
-* Core/main.py
-* Core/util.py
-* Core/csvcore.py
-* Core/erbcore.py
-* Core/result.py
+# 사용된 모듈 및 클래스
+## Core/main.py
+사용된 클래스는 없으며, 코드가 돌아가는 메인 소스코드. 허브의 역할을 한다고 볼 수 있음. 추가적으로 main 내부에서 사용되는 util의 Menu 클래스의 구현하기 힘든 메뉴 선택지 선택 후처리 기능도 담당함.
+## Core/util.py
+여러 모듈에서 사용될만한 기능을 죄다 집어넣은 잡동사니 소스코드. 모든 소스코드가 여기에 일부 또는 전체가 종속되어있음.
+## Core/csvcore.py
+csv를 처리하기 위한 모듈. csv 읽기 기능과 읽기 기능을 활용한 코드 블럭이 위치해 있음.
+* CSVLoad
+* CSVFunc
+## Core/erbcore.py
+erb를 처리하기 위한 모듈. erb 읽기/쓰기(미실장) 기능과 이들을 활용한 코드 블럭, 그리고 erb 메타리스트 자료형 클래스가 있음.
+## Core/result.py
+util 모듈의 shall_save_data 에 저장된 바이너리형 자료형을 txt, erb, srs형으로 변환시키기 위한 모듈. 변환 관련 기능은 erbcore의 경우 아직 완전히 이관되지 않음.
