@@ -6,4 +6,4 @@ Welcome to the EZworkEra wiki!
 EZworkEra의 주 기능은 UpdateEra에 종속되어있기 때문에, UpdateEra에 대해서도 소개하는 것을 목표로 삼고 있습니다.
 # 범례
 * [UpdateEra](https://github.com/SecretU4/EZworkEra/wiki/_UpdateEra)
-* [사용 방법](https://github.com/SecretU4/EZworkEra/wiki/How_to_Use)
+* [사용 방법](https://github.com/SecretU4/EZworkEra/wiki/How-to-Use)
