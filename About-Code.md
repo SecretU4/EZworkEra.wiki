@@ -1,6 +1,6 @@
-# EZworkEra의 모듈
+# EZworkEra의 코드 정보
 
-개발하면서 특정 기능에 사용된 자료형, 클래스 역할 등을 기술합니다. 현재 수정중이기에 각 기능과 대응하지 않을 수 있습니다.
+개발하면서 특정 기능에 사용된 자료형, 클래스 역할 등을 기술합니다. 현재 수정중이기에 최신 버전의 기능과 대응하지 않을 수 있습니다.
 
 ## 사용된 모듈 및 클래스
 
@@ -29,9 +29,19 @@
     1. interface.py  
     2. xmlhandling.py  
 * Standalone 관련 모듈
-    1. convert_helper.py  
+    1. [convert_helper.py](https://github.com/SecretU4/EZworkEra/wiki/convert_helper)  
         이미지 파일 포맷 변환, 텍스트 기반 파일 인코딩 변환, 텍스트 기반 파일 내 이미지 확장자 부분 일괄변환 기능을 구현한 모듈. GUI와 Thread를 지원함.
     2. simple_util.py  
         Standalone - 모듈에서 사용하는 클래스 중 중복되지만 본판에 들어가기에는 애매한 유틸리티 집합
     3. krjp_simple_converter.py  
         현재 개발중인 모듈. 한국어 구상 <-> 일본어 구상을 원활하게 해주는 기능 탑재 예정
+
+## 파일 처리 구조
+
+EZworkEra의 파일 처리 구조는 대략적으로 다음과 같습니다.
+
+1. `usefile.py\\CustomInput` 클래스를 활용해 대상 디랙토리와 인코딩 입력받음
+2. `usefile.py\\LoadFile` 또는 해당 클래스의 자식 클래스를 활용해 파일을 불러옴
+3. `Ctrltool` 디랙토리 내 `000Core.py` 모듈 내 클래스를 통해 파일 처리
+4. `customdb.py` 내 `InfoDict` 또는 `ERBMetaInfo` 자료형 클래스를 통해 결과물 저장. 이때 결과물의 save 처리는 `usefile\\MenuPreset` 클래스의 `shall_save_data` 함수와 `load_saved_data` 함수에서 담당
+5. `Ctrltool\\result.py` 모듈을 통해 4.의 결과물 출력
