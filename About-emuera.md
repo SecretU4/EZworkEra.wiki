@@ -9,3 +9,7 @@ emuera는 Basic에서 영감을 받은 EraBasic이라는 언어 형식을 활용
 ## [변수](https://github.com/SecretU4/EZworkEra/wiki/_Era-Variables)
 
 emuera에서 사용하는 변수의 처리와 관련된 정보는 위의 문서를 참고해주세요.
+
+## [기초문법](_Era-Basic-Grammar)
+
+eraBasic의 기초문법에 대해 알아보려면 위의 문서를 참고해주세요.
