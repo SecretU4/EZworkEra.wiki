@@ -88,7 +88,7 @@ EraBasic에서 처리하는 연산자는 다음과 같습니다.
 
 ```BASIC
 SELECTCASE LOCAL ;LOCAL을 비교함
-CASE 0 ;LOCAL == 0d일 때
+CASE 0 ;LOCAL == 0일 때
     PRINT AAA
     PRINT CCC
 CASE 2 ;LOCAL == 2일 때
