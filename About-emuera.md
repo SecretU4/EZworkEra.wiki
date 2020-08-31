@@ -1,6 +1,6 @@
 # emuera
 
-본 문서는 emuera가 무엇인지에 대해 기술한 문서입니다.
+본 문서는 emuera가 무엇인지에 대해 기술한 문서입니다. 대부분의 정보는 관련 일어 위키 (https://ko.osdn.net/projects/emuera/wiki/) 에서 가져왔습니다.
 
 ## 소개
 
